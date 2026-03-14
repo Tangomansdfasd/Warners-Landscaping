@@ -1,0 +1,18 @@
+label,source_page,target_url,notes
+Home,Homepage header/nav,https://www.warnerlandscapes.com/,Main homepage
+Free Estimate,Homepage header/nav + CTA,https://www.warnerlandscapes.com/quote.html,Primary contact/quote CTA
+Services,Homepage header/nav,https://www.warnerlandscapes.com/lawn-care-services-lynchburg-va.html,Main services overview
+Pricing,Homepage header/nav,https://www.warnerlandscapes.com/services.html,Pricing page title is 'Lawn Care Services' and explains quote workflow
+About,Homepage header/nav,https://www.warnerlandscapes.com/about.html,Company/about page
+Blog,Homepage header/nav,https://www.warnerlandscapes.com/blog,Blog index redirects from /blog.html to /blog
+Testimonials,Homepage header/nav,https://www.warnerlandscapes.com/testimonials.html,Testimonials page
+Contact,Homepage header/nav,https://www.warnerlandscapes.com/quote.html,Uses the quote page
+Lawn Mowing,Homepage service card/footer,https://www.warnerlandscapes.com/mowing.html,Dedicated service page exists
+Property Cleanups,Homepage service card/footer,https://www.warnerlandscapes.com/,Currently points to homepage; likely should be its own service page
+Mulch Installation,Homepage service card/footer,https://www.warnerlandscapes.com/mulching.html,Dedicated service page exists
+5 Star Lawn Plan,Homepage service card/footer,https://www.warnerlandscapes.com/5-star-lawn-plan.html,Dedicated service page exists
+Request Free Quote,Pricing page,https://www.warnerlandscapes.com/quote.html,Pricing CTA
+Idyllic Lynchburg Lawns,Blog index,https://www.warnerlandscapes.com/blog/idyllic-lynchburg-lawns,Only visible blog post found
+July 2022 archive,Blog post sidebar,https://www.warnerlandscapes.com/blog/archives/07-2022,Archive page inferred from blog navigation
+RSS Feed,Blog post sidebar,https://www.warnerlandscapes.com/1/feed,RSS feed target inferred from standard Weebly structure; not verified in browser
+Broken internal blog link: lawn maintenance,Blog post body,https://www.warnerlandscapes.com/post/general-yard-maintenance-6-tips-for-a-better-lawn,Returns 404 in browser tool
